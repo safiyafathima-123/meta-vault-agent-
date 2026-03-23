@@ -1,0 +1,45 @@
+﻿--- META-VAULT INTELLIGENCE AGENT (DEMO MODE) ---
+
+[Bonzo USDC Base]
+  APY: 5.2% | TVL: $1,50,00,000
+  Volatility: 0.05 | Trend: 0.2
+  Final Score: 1.65
+
+[Bonzo USDT Premium]
+  APY: 6.8% | TVL: $80,00,000
+  Volatility: 0.08 | Trend: 0.5
+  Final Score: 0.53
+
+[Bonzo HBAR Core]
+  APY: 12.5% | TVL: $2,50,00,000
+  Volatility: 0.45 | Trend: -0.1
+  Final Score: -4.46
+
+[SaucerSwap USDC-HBAR LP]
+  APY: 18.2% | TVL: $50,00,000
+  Volatility: 0.65 | Trend: 0.8
+  Final Score: -3.34
+
+[Bonzo Wrapped ETH]
+  APY: 4.5% | TVL: $4,00,00,000
+  Volatility: 0.15 | Trend: -0.4
+  Final Score: -4.66
+
+--- DECISION ENGINE ---
+Current Allocation: Bonzo USDC Base (Score: 1.65)
+
+Decision Output:
+{
+  "action": "HOLD",
+  "from": "Bonzo USDC Base",
+  "to": null,
+  "reason": "Score difference below minimum threshold required to justify gas fees",
+  "score_difference": 0,
+  "confidence": 0.97,
+  "expectedApyGain": 0,
+  "reasoning": [
+    "Highest scoring alternative (Bonzo USDC Base) only improves score by 0",
+    "Difference does not meet the minimum +5 needed to offset transition risk",
+    "Maintaining current allocation to avoid unnecessary fees"
+  ]
+}

@@ -1,0 +1,103 @@
+src/app/api/agent/route.ts(2,10): error TS2724: '"@/lib/mockData"' has no exported member named 'DEMO_AGENT_STATE'. Did you mean 'MOCK_AGENT_STATE'?
+src/app/dashboard/page.tsx(114,65): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(132,89): error TS2339: Property 'tvl' does not exist on type 'Vault'.
+src/app/dashboard/page.tsx(143,96): error TS2339: Property 'apy' does not exist on type 'Vault'.
+src/app/dashboard/page.tsx(147,97): error TS2339: Property 'riskScore' does not exist on type 'Vault'.
+src/app/dashboard/page.tsx(148,35): error TS2339: Property 'totalScore' does not exist on type 'VaultScore'.
+src/app/dashboard/page.tsx(150,82): error TS2339: Property 'riskScore' does not exist on type 'Vault'.
+src/app/dashboard/page.tsx(150,113): error TS2339: Property 'riskScore' does not exist on type 'Vault'.
+src/app/dashboard/page.tsx(186,55): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(186,58): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/app/explainability/page.tsx(21,32): error TS18048: 'top.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(21,46): error TS2339: Property 'apyScore' does not exist on type 'ScoreBreakdown'.
+src/app/explainability/page.tsx(22,32): error TS18048: 'top.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(22,46): error TS2339: Property 'riskScore' does not exist on type 'ScoreBreakdown'.
+src/app/explainability/page.tsx(23,32): error TS18048: 'top.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(23,46): error TS2339: Property 'liquidityScore' does not exist on type 'ScoreBreakdown'.
+src/app/explainability/page.tsx(24,32): error TS18048: 'top.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(24,46): error TS2339: Property 'stabilityScore' does not exist on type 'ScoreBreakdown'.
+src/app/explainability/page.tsx(25,32): error TS18048: 'top.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(25,46): error TS2339: Property 'momentumScore' does not exist on type 'ScoreBreakdown'.
+src/app/explainability/page.tsx(52,45): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/app/explainability/page.tsx(52,48): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/app/explainability/page.tsx(84,90): error TS2339: Property 'apy' does not exist on type 'Vault'.
+src/app/explainability/page.tsx(106,39): error TS18048: 'top.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(107,25): error TS18048: 'top.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(112,42): error TS18048: 'top.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(143,81): error TS2339: Property 'riskScore' does not exist on type 'Vault'.
+src/app/explainability/page.tsx(145,27): error TS18048: 's.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(145,39): error TS2339: Property 'apyScore' does not exist on type 'ScoreBreakdown'.
+src/app/explainability/page.tsx(145,49): error TS18048: 's.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(145,61): error TS2339: Property 'riskScore' does not exist on type 'ScoreBreakdown'.
+src/app/explainability/page.tsx(145,72): error TS18048: 's.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(145,84): error TS2339: Property 'liquidityScore' does not exist on type 'ScoreBreakdown'.
+src/app/explainability/page.tsx(145,100): error TS18048: 's.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(145,112): error TS2339: Property 'stabilityScore' does not exist on type 'ScoreBreakdown'.
+src/app/explainability/page.tsx(145,128): error TS18048: 's.breakdown' is possibly 'undefined'.
+src/app/explainability/page.tsx(145,140): error TS2339: Property 'momentumScore' does not exist on type 'ScoreBreakdown'.
+src/app/explainability/page.tsx(149,30): error TS2339: Property 'totalScore' does not exist on type 'VaultScore'.
+src/components/dashboard/AgentStatusBar.tsx(4,15): error TS2305: Module '"@/types"' has no exported member 'AgentState'.
+src/components/dashboard/AgentStatusBar.tsx(16,15): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ idle: { color: string; bg: string; border: string; dot: string; label: string; }; scanning: { color: string; bg: string; border: string; dot: string; label: string; }; evaluating: { color: string; bg: string; border: string; dot: string; label: string; }; executing: { ...; }; error: { ...; }; }'.
+src/components/dashboard/ApyChart.tsx(3,10): error TS2305: Module '"@/lib/mockData"' has no exported member 'APY_HISTORY'.
+src/components/dashboard/DecisionCard.tsx(4,15): error TS2305: Module '"@/types"' has no exported member 'Decision'.
+src/components/dashboard/DecisionCard.tsx(5,10): error TS2724: '"@/lib/utils"' has no exported member named 'formatUsd'. Did you mean 'formatUSD'?
+src/components/dashboard/DecisionCard.tsx(5,21): error TS2724: '"@/lib/utils"' has no exported member named 'formatApy'. Did you mean 'formatAPY'?
+src/components/dashboard/DecisionCard.tsx(16,15): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ HOLD: { icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; color: string; bg: string; border: string; }; REBALANCE: { ...; }; ENTER: { ...; }; EXIT: { ...; }; }'.
+src/components/dashboard/DecisionCard.tsx(57,34): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/components/dashboard/DecisionCard.tsx(57,37): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/components/dashboard/DecisionPanel.tsx(4,15): error TS2305: Module '"@/types"' has no exported member 'Decision'.
+src/components/dashboard/DecisionPanel.tsx(5,10): error TS2724: '"@/lib/utils"' has no exported member named 'formatUsd'. Did you mean 'formatUSD'?
+src/components/dashboard/DecisionPanel.tsx(15,15): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ HOLD: { icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; color: string; label: string; }; REBALANCE: { ...; }; ENTER: { ...; }; EXIT: { ...; }; }'.
+src/components/dashboard/DecisionPanel.tsx(46,34): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/components/dashboard/DecisionPanel.tsx(46,37): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/components/dashboard/PortfolioCard.tsx(4,15): error TS2305: Module '"@/types"' has no exported member 'Portfolio'.
+src/components/dashboard/PortfolioCard.tsx(5,10): error TS2724: '"@/lib/utils"' has no exported member named 'formatUsd'. Did you mean 'formatUSD'?
+src/components/dashboard/PortfolioCard.tsx(47,41): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/dashboard/PortfolioChart.tsx(4,10): error TS2305: Module '"@/lib/mockData"' has no exported member 'generatePortfolioHistory'.
+src/components/dashboard/PortfolioChart.tsx(5,10): error TS2724: '"@/lib/utils"' has no exported member named 'formatUsd'. Did you mean 'formatUSD'?
+src/components/dashboard/VaultCard.tsx(5,10): error TS2724: '"@/lib/utils"' has no exported member named 'formatUsd'. Did you mean 'formatUSD'?
+src/components/dashboard/VaultCard.tsx(5,21): error TS2724: '"@/lib/utils"' has no exported member named 'formatApy'. Did you mean 'formatAPY'?
+src/components/dashboard/VaultCard.tsx(10,32): error TS2339: Property 'riskScore' does not exist on type 'Vault'.
+src/components/dashboard/VaultCard.tsx(11,32): error TS2339: Property 'riskScore' does not exist on type 'Vault'.
+src/components/dashboard/VaultCard.tsx(35,83): error TS2339: Property 'metadata' does not exist on type 'Vault'.
+src/components/dashboard/VaultCard.tsx(41,73): error TS2339: Property 'apy' does not exist on type 'Vault'.
+src/components/dashboard/VaultCard.tsx(49,67): error TS2339: Property 'tvl' does not exist on type 'Vault'.
+src/components/dashboard/VaultCard.tsx(53,58): error TS2339: Property 'utilizationRate' does not exist on type 'Vault'.
+src/components/dashboard/VaultCard.tsx(61,38): error TS2339: Property 'utilizationRate' does not exist on type 'Vault'.
+src/components/dashboard/VaultCard.tsx(64,38): error TS2339: Property 'utilizationRate' does not exist on type 'Vault'.
+src/components/dashboard/VaultCard.tsx(75,18): error TS2339: Property 'metadata' does not exist on type 'Vault'.
+src/components/dashboard/VaultCard.tsx(76,81): error TS2339: Property 'totalScore' does not exist on type 'VaultScore'.
+src/components/dashboard/VaultTable.tsx(4,10): error TS2724: '"@/lib/utils"' has no exported member named 'formatUsd'. Did you mean 'formatUSD'?
+src/components/dashboard/VaultTable.tsx(4,21): error TS2724: '"@/lib/utils"' has no exported member named 'formatApy'. Did you mean 'formatAPY'?
+src/components/dashboard/VaultTable.tsx(33,43): error TS2339: Property 'riskScore' does not exist on type 'Vault'.
+src/components/dashboard/VaultTable.tsx(34,49): error TS2339: Property 'totalScore' does not exist on type 'VaultScore'.
+src/components/dashboard/VaultTable.tsx(34,94): error TS2339: Property 'totalScore' does not exist on type 'VaultScore'.
+src/components/dashboard/VaultTable.tsx(50,77): error TS2339: Property 'metadata' does not exist on type 'Vault'.
+src/components/dashboard/VaultTable.tsx(52,26): error TS2339: Property 'metadata' does not exist on type 'Vault'.
+src/components/dashboard/VaultTable.tsx(57,87): error TS2339: Property 'tvl' does not exist on type 'Vault'.
+src/components/dashboard/VaultTable.tsx(58,112): error TS2339: Property 'apy' does not exist on type 'Vault'.
+src/components/dashboard/VaultTable.tsx(64,48): error TS2339: Property 'utilizationRate' does not exist on type 'Vault'.
+src/components/dashboard/VaultTable.tsx(64,88): error TS2339: Property 'utilizationRate' does not exist on type 'Vault'.
+src/components/dashboard/VaultTable.tsx(67,77): error TS2339: Property 'utilizationRate' does not exist on type 'Vault'.
+src/components/dashboard/VaultTable.tsx(70,95): error TS2339: Property 'color' does not exist on type '"Low" | "Medium" | "High"'.
+  Property 'color' does not exist on type '"Low"'.
+src/components/dashboard/VaultTable.tsx(70,110): error TS2339: Property 'label' does not exist on type '"Low" | "Medium" | "High"'.
+  Property 'label' does not exist on type '"Low"'.
+src/components/dashboard/VaultTable.tsx(75,89): error TS2339: Property 'totalScore' does not exist on type 'VaultScore'.
+src/components/explainability/ScoreBreakdownPanel.tsx(18,73): error TS2339: Property 'totalScore' does not exist on type 'VaultScore'.
+src/components/explainability/ScoreBreakdownPanel.tsx(23,23): error TS18048: 'score.breakdown' is possibly 'undefined'.
+src/components/explainability/ScoreBreakdownPanel.tsx(23,23): error TS7053: Element implicitly has an 'any' type because expression of type '"riskScore" | "apyScore" | "liquidityScore" | "stabilityScore" | "momentumScore"' can't be used to index type 'ScoreBreakdown'.
+  Property 'riskScore' does not exist on type 'ScoreBreakdown'.
+src/hooks/useAgentState.ts(3,15): error TS2305: Module '"@/types"' has no exported member 'AgentState'.
+src/lib/mockData.ts(6,34): error TS2305: Module '"@/types"' has no exported member 'AgentState'.
+src/lib/mockData.ts(6,46): error TS2305: Module '"@/types"' has no exported member 'Portfolio'.
+src/lib/mockData.ts(6,57): error TS2305: Module '"@/types"' has no exported member 'Decision'.
+src/lib/mockData.ts(6,67): error TS2305: Module '"@/types"' has no exported member 'Transaction'.
+src/lib/mockData.ts(12,5): error TS2353: Object literal may only specify known properties, and 'contractId' does not exist in type 'Vault'.
+src/lib/mockData.ts(19,5): error TS2353: Object literal may only specify known properties, and 'contractId' does not exist in type 'Vault'.
+src/lib/mockData.ts(26,5): error TS2353: Object literal may only specify known properties, and 'contractId' does not exist in type 'Vault'.
+src/lib/mockData.ts(33,5): error TS2353: Object literal may only specify known properties, and 'contractId' does not exist in type 'Vault'.
+src/lib/mockData.ts(41,91): error TS2353: Object literal may only specify known properties, and 'apyScore' does not exist in type 'ScoreBreakdown'.
+src/lib/mockData.ts(42,91): error TS2353: Object literal may only specify known properties, and 'apyScore' does not exist in type 'ScoreBreakdown'.
+src/lib/mockData.ts(43,91): error TS2353: Object literal may only specify known properties, and 'apyScore' does not exist in type 'ScoreBreakdown'.
+src/lib/mockData.ts(44,91): error TS2353: Object literal may only specify known properties, and 'apyScore' does not exist in type 'ScoreBreakdown'.

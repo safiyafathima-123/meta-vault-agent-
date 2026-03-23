@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --vault:    #00FFB2;
+  --vault-dk: #00CC8E;
+  --hedera:   #8259EF;
+  --surface1: #0A0B0F;
+  --surface2: #111318;
+  --surface3: #1A1D26;
+  --surface4: #232735;
+  --border:   #2A2D3A;
+  --border-b: #3D4155;
+  --text-1:   #F0F2F8;
+  --text-2:   #9BA3BF;
+  --text-3:   #5C6480;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--surface1);
+  color: var(--text-1);
+  font-family: 'Space Grotesk', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--surface2); }
+::-webkit-scrollbar-thumb { background: var(--border-b); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-3); }
+
+/* Glow utilities */
+.glow-vault  { box-shadow: 0 0 20px #00FFB230, 0 0 40px #00FFB210; }
+.glow-hedera { box-shadow: 0 0 20px #8259EF30, 0 0 40px #8259EF10; }
+.text-glow   { text-shadow: 0 0 20px currentColor; }
+
+/* Grid pattern background */
+.grid-bg {
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Animated gradient border */
+.gradient-border {
+  position: relative;
+  border: 1px solid transparent;
+  background-clip: padding-box;
+}
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, var(--vault), var(--hedera));
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.gradient-border:hover::before { opacity: 1; }
+
+/* Status pulse dots */
+.status-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.status-dot.idle     { background: var(--text-3); }
+.status-dot.scanning { background: #60A5FA; animation: pulse 1s infinite; }
+.status-dot.evaluating { background: #F59E0B; animation: pulse 0.7s infinite; }
+.status-dot.executing  { background: var(--vault); animation: pulse 0.5s infinite; }
+.status-dot.error    { background: #EF4444; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(1.3); }
+}
+
+/* Number counter animation */
+.mono { font-family: 'JetBrains Mono', monospace; }
